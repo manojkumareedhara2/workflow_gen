@@ -1,8 +1,5 @@
 # Multi-Agent Workflow Generator
 
-A Python-based system that converts natural language requirements into structured workflows using multiple AI agents.
-
-## Features
 - Multi-agent pipeline for workflow generation
 - Parallel execution and branching capabilities
 - KPI tracking and measurable goals
@@ -17,15 +14,15 @@ A Python-based system that converts natural language requirements into structure
    ```
 
 2. **Set up environment:**
-   ```bash
-   # Add your OpenAI API key to .env file
-   echo "OPENAI_API_KEY=your-api-key" > .env
-   ```
+
+Add your OpenAI API key to .env file .env
+
 
 ## Usage
 
 **Generate a workflow from a text document:**
 ```bash
+#python meta_agent_system.py textfile
 python meta_agent_system.py test_documents/customer_support.txt
 ```
 
