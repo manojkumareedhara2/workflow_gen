@@ -1,0 +1,28 @@
+We need to build a comprehensive data analytics platform to process and analyze large volumes of customer behavior data. The system should handle:
+
+Data Collection & Ingestion:
+- Real-time streaming data from web analytics, mobile apps, and IoT devices
+- Batch processing of historical data from multiple sources
+- Data validation and cleansing to ensure quality
+- Schema evolution handling for changing data structures
+
+Data Processing & Storage:
+- Distributed processing using Apache Spark for large datasets
+- Columnar storage optimization for analytical queries
+- Data partitioning strategies for improved performance
+- Incremental data processing to handle updates efficiently
+
+Analytics & Insights:
+- Customer segmentation based on behavior patterns
+- Predictive analytics for churn prediction and lifetime value
+- Real-time dashboards with key performance indicators
+- Advanced statistical analysis and machine learning models
+- A/B testing framework for product optimization
+
+Data Visualization & Reporting:
+- Interactive dashboards with drill-down capabilities
+- Automated report generation and distribution
+- Custom alert system for anomaly detection
+- Export capabilities for further analysis
+
+The platform should be scalable, secure, and compliant with data privacy regulations while providing actionable insights to business stakeholders.
