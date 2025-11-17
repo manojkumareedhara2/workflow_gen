@@ -46,9 +46,7 @@ venv.bak/
 ehthumbs.db
 Thumbs.db
 
-# Generated workflow files (keep templates/examples)
-generated_workflow*.json
-workflow_report*.txt
+
 
 # Logs
 *.log
@@ -70,3 +68,6 @@ htmlcov/
 
 # Documentation
 docs/_build/
+
+# Trae IDE documents
+.trae/

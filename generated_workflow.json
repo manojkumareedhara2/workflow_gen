@@ -1,0 +1,780 @@
+{
+  "workflow_metadata": {
+    "version": "2.0",
+    "workflow_type": "customer_support",
+    "agent_architecture": {
+      "total_agents": 7,
+      "types": [
+        "context",
+        "structure",
+        "intent",
+        "domain",
+        "gap",
+        "relationship",
+        "validation"
+      ]
+    },
+    "compatibility": [
+      "LangGraph",
+      "CrewAI",
+      "AutoGen",
+      "n8n",
+      "custom"
+    ],
+    "confidence_score": 0.8285714285714285,
+    "execution_model": {
+      "supports_parallelism": true,
+      "branching": true,
+      "phases": [
+        "ideation",
+        "review_approval"
+      ]
+    }
+  },
+  "input_analysis": {
+    "document_structure": {
+      "document_type": "agent_specification",
+      "sections": [
+        "introduction",
+        "requirements"
+      ],
+      "complexity_level": "medium",
+      "primary_domain": "business",
+      "estimated_agents": 8
+    },
+    "document_metadata": {
+      "system_name": "Legacy Customer Support System",
+      "version": "Unknown",
+      "author": "Unknown",
+      "created_date": "Unknown",
+      "purpose": "To overhaul the existing customer support system by implementing an intelligent framework that automates ticket handling, enhances agent efficiency, enables proactive customer health monitoring, and integrates omnichannel support to improve response times and customer satisfaction.",
+      "target_framework": "AI-Driven Omnichannel Customer Support Framework",
+      "detected_workflow_type": "customer_support"
+    },
+    "chunk_analysis": {
+      "total_chunks": 4,
+      "average_confidence": 0.7125
+    }
+  },
+  "agent_definitions": {
+    "context": {
+      "name": "context",
+      "purpose": "context",
+      "capabilities": [
+        "high_level_understanding",
+        "context_extraction",
+        "purpose_identification"
+      ],
+      "tools": [
+        "openrouter"
+      ],
+      "confidence": "high"
+    },
+    "structure": {
+      "name": "structure",
+      "purpose": "structure",
+      "capabilities": [
+        "pattern_identification",
+        "section_detection",
+        "flow_mapping"
+      ],
+      "tools": [
+        "openrouter"
+      ],
+      "confidence": "high"
+    },
+    "intent": {
+      "name": "intent",
+      "purpose": "intent",
+      "capabilities": [
+        "goal_extraction",
+        "motivation_analysis",
+        "intent_classification"
+      ],
+      "tools": [
+        "openrouter"
+      ],
+      "confidence": "high"
+    },
+    "domain": {
+      "name": "domain",
+      "purpose": "domain",
+      "capabilities": [
+        "domain_validation",
+        "enrichment"
+      ],
+      "tools": [
+        "openrouter"
+      ],
+      "confidence": "medium"
+    },
+    "gap": {
+      "name": "gap",
+      "purpose": "gap",
+      "capabilities": [],
+      "tools": [
+        "openrouter"
+      ],
+      "confidence": "medium"
+    },
+    "relationship": {
+      "name": "relationship",
+      "purpose": "relationship",
+      "capabilities": [],
+      "tools": [
+        "openrouter"
+      ],
+      "confidence": "medium"
+    },
+    "validation": {
+      "name": "validation",
+      "purpose": "validation",
+      "capabilities": [],
+      "tools": [
+        "openrouter"
+      ],
+      "confidence": "medium"
+    }
+  },
+  "agent_findings": {
+    "context": {
+      "context_analysis": {
+        "analysis": {
+          "analysis": {
+            "primary_purpose": "To overhaul customer support systems by integrating automation, AI-driven tools, and omnichannel workflows to improve response times, reduce agent workload, and enhance customer satisfaction through proactive and consistent service delivery.",
+            "target_domain": "Customer service and support operations across industries requiring high-volume, multi-channel support (e.g., SaaS, e-commerce, telecommunications, finance).",
+            "intended_users": "Customer support agents, team leads, IT/operations managers, customer success teams, and end-customers interacting via support channels (e.g., chatbots, self-service portals).",
+            "complexity_level": "High - Involves integrating AI/ML models, cross-channel systems, automation workflows, and data analytics capabilities across existing infrastructure.",
+            "key_objectives": [
+              "Automate ticket triage via urgency/priority scoring",
+              "Centralize customer context for agents",
+              "Build AI-powered knowledge base with context-aware search",
+              "Deploy chatbots for triage and common queries",
+              "Standardize omnichannel ticket routing",
+              "Implement proactive customer health monitoring",
+              "Create self-service options to reduce agent load",
+              "Ensure response consistency through centralized workflows"
+            ],
+            "success_criteria": [
+              "Average response time < 2 hours for email/chat",
+              "90% reduction in repetitive question handling through chatbots/self-service",
+              "85%+ customer satisfaction score (CSAT)",
+              "95%+ ticket resolution accuracy with suggested responses",
+              "30%+ reduction in agent search time",
+              "Full integration of email, chat, and phone channels",
+              "Proactive outreach to 100% of at-risk customers",
+              "Comprehensive analytics dashboard with real-time metrics"
+            ],
+            "business_value_proposition": "Reduced operational costs through automation, increased customer retention via faster/resolution rates, scalable support capacity without headcount increases, and data-driven decision-making through unified analytics.",
+            "technical_scope": [
+              "Unified multi-channel support platform (email, chat, phone, social)",
+              "AI/ML modules for NLP-driven categorization, sentiment analysis, and ticket prioritization",
+              "CRM integration for centralized customer history",
+              "Chatbot/IVR system with conditional logic for triage",
+              "Automated workflow engine for routing/escalation",
+              "Proactive monitoring system for usage analytics",
+              "Self-service portal with AI search and knowledge base",
+              "Real-time analytics dashboard for KPI tracking (e.g., SLA adherence, CSAT, resolution rates)"
+            ]
+          }
+        }
+      },
+      "metadata": {}
+    },
+    "structure": {
+      "sections": [
+        {
+          "name": "Current Issues",
+          "type": "critical_issues",
+          "items": [
+            "Average response time of 24-48 hours for email support",
+            "High volume of repetitive questions about basic features",
+            "Lack of proper ticket prioritization system",
+            "No integration between email, chat, and phone support channels",
+            "Customer frustration with long hold times on phone support",
+            "Agents spending too much time searching for customer history",
+            "No proactive support or customer health monitoring"
+          ]
+        },
+        {
+          "name": "Proposed Solutions",
+          "type": "action_plan",
+          "items": [
+            "Automatically categorize and prioritize tickets based on urgency and customer value",
+            "Provide agents with complete customer context and suggested responses",
+            "Create a comprehensive knowledge base with AI-powered search",
+            "Implement chatbots for common inquiries and initial triage",
+            "Set up automated workflows for ticket routing and escalation",
+            "Enable proactive outreach to at-risk customers",
+            "Integrate all communication channels into a unified dashboard"
+          ]
+        }
+      ],
+      "patterns": {
+        "bullet_points": true,
+        "numbered_lists": false,
+        "one_to_one_correspondence": true,
+        "issue_to_solution_mapping": true
+      },
+      "information_flow": {
+        "start": "Current Issues",
+        "sequence": [
+          "Proposed Solutions"
+        ],
+        "mapping": {
+          "1": "Automatically categorize and prioritize tickets",
+          "2": "Provide agents with complete customer context",
+          "3": "AI-powered knowledge base",
+          "4": "Implement chatbots",
+          "5": "Automated workflows",
+          "6": "Proactive outreach",
+          "7": "Unified dashboard integration"
+        }
+      }
+    },
+    "intent": {
+      "goals_analysis": {
+        "primary_goals": [
+          {
+            "description": "Automatically categorize and prioritize tickets based on urgency and customer value",
+            "dependencies": [
+              "Integrate all communication channels into a unified dashboard",
+              "Implement AI-powered ticket routing workflows"
+            ]
+          },
+          {
+            "description": "Provide agents with complete customer context and suggested responses",
+            "dependencies": [
+              "Create unified customer context database",
+              "Implement AI-powered knowledge base integration"
+            ]
+          },
+          {
+            "description": "Set up automated workflows for ticket routing and escalation",
+            "dependencies": [
+              "Create comprehensive ticket prioritization taxonomy",
+              "Implement unified CX platform architecture"
+            ]
+          },
+          {
+            "description": "Enable proactive outreach to at-risk customers",
+            "dependencies": [
+              "Customer health monitoring system development",
+              "Unified CX platform implementation"
+            ]
+          },
+          {
+            "description": "Generate performance analytics and customer satisfaction metrics",
+            "dependencies": [
+              "Unified data integration layer",
+              "Real-time monitoring tools implementation"
+            ]
+          }
+        ],
+        "secondary_goals": [
+          {
+            "description": "Create a comprehensive knowledge base with AI-powered search",
+            "dependencies": [
+              "Customer context analysis requirements",
+              "Self-service portal implementation needs"
+            ]
+          },
+          {
+            "description": "Implement chatbots for common inquiries and initial triage",
+            "dependencies": [
+              "Natural language understanding systems",
+              "Omnichannel integration framework"
+            ]
+          }
+        ],
+        "business_goals": [
+          {
+            "description": "Reduce operational costs through automation",
+            "dependencies": [
+              "Automate repetitive inquiry handling",
+              "Optimize agent time allocation"
+            ]
+          },
+          {
+            "description": "Improve customer retention rates",
+            "dependencies": [
+              "Proactive support capabilities",
+              "Consistent service quality improvements"
+            ]
+          }
+        ],
+        "technical_goals": [
+          {
+            "description": "Integrate all communication channels into a unified dashboard",
+            "dependencies": [
+              "Backend API development",
+              "Data synchronization protocols"
+            ]
+          },
+          {
+            "description": "Implement AI-powered ticket classification system",
+            "dependencies": [
+              "Machine learning model training",
+              "Data labeling requirements"
+            ]
+          },
+          {
+            "description": "Develop scalable knowledge base management system",
+            "dependencies": [
+              "Content categorization framework",
+              "Search engine optimization algorithms"
+            ]
+          }
+        ],
+        "user_goals": [
+          {
+            "description": "Agents achieving faster resolution times",
+            "dependencies": [
+              "Unified customer view access",
+              "AI-powered suggestions systems"
+            ]
+          },
+          {
+            "description": "Customers experiencing reduced wait times",
+            "dependencies": [
+              "Self-service options implementation",
+              "AI triage system functionality"
+            ]
+          }
+        ],
+        "system_goals": [
+          {
+            "description": "Create omnichannel customer communication platform",
+            "dependencies": [
+              "CXCloud implementation",
+              "Data governance architecture"
+            ]
+          },
+          {
+            "description": "Enable real-time customer health monitoring",
+            "dependencies": [
+              "Data analytics pipeline development",
+              "Predictive modeling capabilities"
+            ]
+          }
+        ],
+        "success_criteria": [
+          "Reduce average response time below 2 hours",
+          "Maintain 95%+ SLA adherence",
+          "Achieve 80%+ first contact resolution rate",
+          "Increase customer satisfaction score to 4.5/5 or higher"
+        ]
+      }
+    },
+    "domain": {
+      "identified_domains": [],
+      "validation_results": []
+    },
+    "gap": {
+      "gaps": [],
+      "analysis_summary": {
+        "completeness_score": 1.0
+      }
+    },
+    "relationship": {
+      "relationships": [],
+      "dependency_chains": []
+    },
+    "validation": {
+      "validation_results": [
+        {
+          "rule_id": "STRUCT_001",
+          "passed": true,
+          "message": "sections present",
+          "details": {
+            "section_count": 2
+          },
+          "suggestions": [],
+          "severity": "error"
+        },
+        {
+          "rule_id": "INTENT_001",
+          "passed": false,
+          "message": "no primary goals",
+          "details": {
+            "primary_goals_count": 0
+          },
+          "suggestions": [
+            "clarify_intent",
+            "add_primary_goals"
+          ],
+          "severity": "error"
+        },
+        {
+          "rule_id": "LOGIC_001",
+          "passed": true,
+          "message": "no cycles",
+          "details": {
+            "cycles": []
+          },
+          "suggestions": [],
+          "severity": "error"
+        }
+      ],
+      "validation_report": {
+        "total_checks": 3,
+        "passed_checks": 2,
+        "failed_checks": 1,
+        "warnings": 0,
+        "validation_score": 0.6666666666666666,
+        "overall_status": "invalid"
+      },
+      "recommendations": [
+        "improve_structure",
+        "clarify_intent"
+      ]
+    }
+  },
+  "workflow_graph": {
+    "nodes": [
+      "system_purpose",
+      "phase_ideation",
+      "phase_review_approval",
+      "section_0",
+      "section_1",
+      "goal_0",
+      "parallel_goal_0",
+      "Integrate all communication channels into a unified dashboard",
+      "Implement AI-powered ticket routing workflows",
+      "goal_0_revise",
+      "goal_1",
+      "parallel_goal_1",
+      "Create unified customer context database",
+      "Implement AI-powered knowledge base integration",
+      "goal_1_revise",
+      "goal_2",
+      "parallel_goal_2",
+      "Create comprehensive ticket prioritization taxonomy",
+      "Implement unified CX platform architecture",
+      "goal_2_revise",
+      "goal_3",
+      "parallel_goal_3",
+      "Customer health monitoring system development",
+      "Unified CX platform implementation",
+      "goal_3_revise",
+      "goal_4",
+      "parallel_goal_4",
+      "Unified data integration layer",
+      "Real-time monitoring tools implementation",
+      "goal_4_revise",
+      "kpi_0",
+      "kpi_1",
+      "kpi_2",
+      "kpi_3"
+    ],
+    "edges": [
+      {
+        "from": "system_purpose",
+        "to": "phase_ideation",
+        "relationship": "phase"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Integrate all communication channels into a unified dashboard",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Implement AI-powered ticket routing workflows",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Create unified customer context database",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Implement AI-powered knowledge base integration",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Create comprehensive ticket prioritization taxonomy",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Implement unified CX platform architecture",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Customer health monitoring system development",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Unified CX platform implementation",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Unified data integration layer",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_ideation",
+        "to": "Real-time monitoring tools implementation",
+        "relationship": "parallel"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_0",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_0_revise",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_1",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_1_revise",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_2",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_2_revise",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_3",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_3_revise",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_4",
+        "relationship": "branch"
+      },
+      {
+        "from": "phase_review_approval",
+        "to": "goal_4_revise",
+        "relationship": "branch"
+      },
+      {
+        "from": "goal_0",
+        "to": "phase_review_approval",
+        "relationship": "review_gate"
+      },
+      {
+        "from": "parallel_goal_0",
+        "to": "goal_0",
+        "relationship": "supports"
+      },
+      {
+        "from": "Integrate all communication channels into a unified dashboard",
+        "to": "parallel_goal_0",
+        "relationship": "parallel"
+      },
+      {
+        "from": "Implement AI-powered ticket routing workflows",
+        "to": "parallel_goal_0",
+        "relationship": "parallel"
+      },
+      {
+        "from": "goal_1",
+        "to": "phase_review_approval",
+        "relationship": "review_gate"
+      },
+      {
+        "from": "parallel_goal_1",
+        "to": "goal_1",
+        "relationship": "supports"
+      },
+      {
+        "from": "Create unified customer context database",
+        "to": "parallel_goal_1",
+        "relationship": "parallel"
+      },
+      {
+        "from": "Implement AI-powered knowledge base integration",
+        "to": "parallel_goal_1",
+        "relationship": "parallel"
+      },
+      {
+        "from": "goal_2",
+        "to": "phase_review_approval",
+        "relationship": "review_gate"
+      },
+      {
+        "from": "parallel_goal_2",
+        "to": "goal_2",
+        "relationship": "supports"
+      },
+      {
+        "from": "Create comprehensive ticket prioritization taxonomy",
+        "to": "parallel_goal_2",
+        "relationship": "parallel"
+      },
+      {
+        "from": "Implement unified CX platform architecture",
+        "to": "parallel_goal_2",
+        "relationship": "parallel"
+      },
+      {
+        "from": "goal_3",
+        "to": "phase_review_approval",
+        "relationship": "review_gate"
+      },
+      {
+        "from": "parallel_goal_3",
+        "to": "goal_3",
+        "relationship": "supports"
+      },
+      {
+        "from": "Customer health monitoring system development",
+        "to": "parallel_goal_3",
+        "relationship": "parallel"
+      },
+      {
+        "from": "Unified CX platform implementation",
+        "to": "parallel_goal_3",
+        "relationship": "parallel"
+      },
+      {
+        "from": "goal_4",
+        "to": "phase_review_approval",
+        "relationship": "review_gate"
+      },
+      {
+        "from": "parallel_goal_4",
+        "to": "goal_4",
+        "relationship": "supports"
+      },
+      {
+        "from": "Unified data integration layer",
+        "to": "parallel_goal_4",
+        "relationship": "parallel"
+      },
+      {
+        "from": "Real-time monitoring tools implementation",
+        "to": "parallel_goal_4",
+        "relationship": "parallel"
+      }
+    ]
+  },
+  "deployment": {
+    "frameworks": [
+      "LangGraph",
+      "CrewAI",
+      "AutoGen",
+      "n8n"
+    ],
+    "config": {
+      "routing": "confidence_weighted",
+      "validation": true
+    }
+  },
+  "validation_mechanisms": {
+    "schema_validation": true,
+    "report": {
+      "validation_results": [
+        {
+          "rule_id": "STRUCT_001",
+          "passed": true,
+          "message": "sections present",
+          "details": {
+            "section_count": 2
+          },
+          "suggestions": [],
+          "severity": "error"
+        },
+        {
+          "rule_id": "INTENT_001",
+          "passed": false,
+          "message": "no primary goals",
+          "details": {
+            "primary_goals_count": 0
+          },
+          "suggestions": [
+            "clarify_intent",
+            "add_primary_goals"
+          ],
+          "severity": "error"
+        },
+        {
+          "rule_id": "LOGIC_001",
+          "passed": true,
+          "message": "no cycles",
+          "details": {
+            "cycles": []
+          },
+          "suggestions": [],
+          "severity": "error"
+        }
+      ],
+      "validation_report": {
+        "total_checks": 3,
+        "passed_checks": 2,
+        "failed_checks": 1,
+        "warnings": 0,
+        "validation_score": 0.6666666666666666,
+        "overall_status": "invalid"
+      },
+      "recommendations": [
+        "improve_structure",
+        "clarify_intent"
+      ]
+    },
+    "schema_errors": [],
+    "graph_checks": {
+      "dangling_edges": [],
+      "has_cycles": true,
+      "cycles": [
+        [
+          "goal_0",
+          "phase_review_approval"
+        ],
+        [
+          "phase_review_approval",
+          "goal_1"
+        ],
+        [
+          "phase_review_approval",
+          "goal_2"
+        ],
+        [
+          "phase_review_approval",
+          "goal_3"
+        ],
+        [
+          "phase_review_approval",
+          "goal_4"
+        ]
+      ],
+      "node_count": 34,
+      "edge_count": 41
+    }
+  },
+  "output_spec": {
+    "name": "GeneratedWorkflow",
+    "inputs": [
+      "document_text"
+    ],
+    "outputs": [
+      "workflow_json"
+    ]
+  }
+}
